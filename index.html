@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="id">
 <head>
@@ -5,73 +6,398 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portofolio Restu Putra — Frontend Developer dan UI/UX Designer.">
   <title>Restu Putra — Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
+
 <header class="topbar">
   <a class="brand" href="#home">RESTU<span>.</span></a>
+
   <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
   <nav id="navMenu">
-    <a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#skills">Keahlian</a>
-    <a href="#projects">Proyek</a><a href="#education">Pendidikan</a><a href="#contact">Kontak</a>
+    <a href="#home">Beranda</a>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#projects">Proyek</a>
+    <a href="#education">Pendidikan</a>
+    <a href="#certificates">Sertifikat</a>
+    <a href="#contact">Kontak</a>
   </nav>
+
   <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">☀ / ☾</button>
 </header>
+
 <main>
+
+  <!-- HERO -->
   <section class="hero section" id="home">
     <div class="hero-copy">
       <p class="eyebrow">SIDOARJO, JAWA TIMUR · WEB & UI/UX PORTFOLIO</p>
-      <p class="hello">Halo, Saya</p><h1>Restu <span>Putra.</span></h1>
+      <p class="hello">Halo, Saya</p>
+
+      <h1>Restu <span>Putra.</span></h1>
+
       <h2>Frontend Developer <span class="muted">· UI/UX Designer</span></h2>
-      <p class="lead">Pelajar Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo yang berfokus pada pengembangan antarmuka web modern, desain UI/UX responsif, dan pembuatan produk digital yang rapi.</p>
-      <div class="actions"><a class="btn primary" href="#contact">Hubungi Saya</a><a class="btn secondary" href="#projects">Lihat Proyek</a></div>
-      <p class="social-note">Terhubung: <a href="#contact">Mari berkenalan ↗</a></p>
+
+      <p class="lead">
+        Pelajar Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo
+        yang berfokus pada pengembangan antarmuka web modern,
+        desain UI/UX responsif, dan pembuatan produk digital yang rapi.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="#contact">Hubungi Saya</a>
+        <a class="btn secondary" href="#projects">Lihat Proyek</a>
+      </div>
+
+      <p class="social-note">
+        Terhubung: <a href="#contact">Mari berkenalan ↗</a>
+      </p>
     </div>
+
     <div class="hero-visual">
-      <div class="portrait-frame"><img src="assets/hero_restu_portrait_1796189976153.jpg" alt="Potret Restu Putra"></div>
-      <div class="floating-card"><span class="status-dot"></span> Open to learn & collaborate<br><strong>Frontend Web · UI/UX</strong></div>
+      <div class="portrait-frame">
+        <img src="assets/hero_restu_portrait_1796189976153.jpg" alt="Potret Restu Putra">
+      </div>
+
+      <div class="floating-card">
+        <span class="status-dot"></span>
+        Open to learn & collaborate
+        <br>
+        <strong>Frontend Web · UI/UX</strong>
+      </div>
     </div>
   </section>
-  <div class="ticker"><span>FRONTEND WEB DEVELOPMENT　·　UI/UX INTERFACE DESIGN　·　HTML · CSS · JAVASCRIPT · REACT　·　</span></div>
+
+  <div class="ticker">
+    <span>FRONTEND WEB DEVELOPMENT　·　UI/UX INTERFACE DESIGN　·　HTML · CSS · JAVASCRIPT · REACT　·　</span>
+  </div>
+
+  <!-- ABOUT -->
   <section class="section" id="about">
-    <p class="eyebrow">TENTANG SAYA</p><h2 class="section-title">Membangun pengalaman web yang <span>rapi, fungsional,</span> dan mudah digunakan.</h2>
-    <div class="two-col"><p>Saya adalah pelajar jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo yang memiliki minat besar pada pengembangan web frontend dan desain antarmuka pengguna.</p><p>Sehari-hari saya mengeksplorasi HTML5, CSS3/Tailwind, JavaScript, React, perancangan tata letak antarmuka web, serta berkomunikasi dalam Bahasa Indonesia, Bahasa Inggris, dan mempelajari Bahasa Jepang.</p></div>
-    <div class="chips"><span>HTML5</span><span>CSS3 / Tailwind</span><span>JavaScript</span><span>React</span><span>UI/UX Design</span><span>Git & GitHub</span><span>Responsive Layout</span></div>
+    <p class="eyebrow">TENTANG SAYA</p>
+
+    <h2 class="section-title">
+      Membangun pengalaman web yang
+      <span>rapi, fungsional,</span> dan mudah digunakan.
+    </h2>
+
+    <div class="two-col">
+      <p>
+        Saya adalah pelajar jurusan Rekayasa Perangkat Lunak (RPL)
+        di SMK Krian 1 Sidoarjo yang memiliki minat besar pada
+        pengembangan web frontend dan desain antarmuka pengguna.
+      </p>
+
+      <p>
+        Sehari-hari saya mengeksplorasi HTML5, CSS3/Tailwind,
+        JavaScript, React, perancangan tata letak antarmuka web,
+        serta berkomunikasi dalam Bahasa Indonesia, Bahasa Inggris,
+        dan mempelajari Bahasa Jepang.
+      </p>
+    </div>
+
+    <div class="chips">
+      <span>HTML5</span>
+      <span>CSS3 / Tailwind</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>UI/UX Design</span>
+      <span>Git & GitHub</span>
+      <span>Responsive Layout</span>
+    </div>
   </section>
+
+  <!-- SKILLS -->
   <section class="section alt" id="skills">
-    <p class="eyebrow">KEAHLIAN CODING & TEKNIS</p><h2 class="section-title">Tingkat pemahaman <span>pemrograman.</span></h2>
+    <p class="eyebrow">KEAHLIAN CODING & TEKNIS</p>
+
+    <h2 class="section-title">
+      Tingkat pemahaman <span>pemrograman.</span>
+    </h2>
+
     <div class="skill-list">
-      <div class="skill"><div><b>HTML5</b><span>89%</span></div><div class="track"><i style="width:89%"></i></div></div>
-      <div class="skill"><div><b>CSS3 & Tailwind CSS</b><span>84%</span></div><div class="track"><i style="width:84%"></i></div></div>
-      <div class="skill"><div><b>UI/UX & Layout Web</b><span>82%</span></div><div class="track"><i style="width:82%"></i></div></div>
-      <div class="skill"><div><b>JavaScript</b><span>76%</span></div><div class="track"><i style="width:76%"></i></div></div>
-      <div class="skill"><div><b>React & TypeScript</b><span>72%</span></div><div class="track"><i style="width:72%"></i></div></div>
-      <div class="skill"><div><b>Git & Basis Data Dasar</b><span>68%</span></div><div class="track"><i style="width:68%"></i></div></div>
+
+      <div class="skill">
+        <div><b>HTML5</b><span>89%</span></div>
+        <div class="track"><i style="width:89%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>CSS3 & Tailwind CSS</b><span>84%</span></div>
+        <div class="track"><i style="width:84%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>UI/UX & Layout Web</b><span>82%</span></div>
+        <div class="track"><i style="width:82%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>JavaScript</b><span>76%</span></div>
+        <div class="track"><i style="width:76%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>React & TypeScript</b><span>72%</span></div>
+        <div class="track"><i style="width:72%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>Git & Basis Data Dasar</b><span>68%</span></div>
+        <div class="track"><i style="width:68%"></i></div>
+      </div>
+
     </div>
   </section>
+
+  <!-- PROJECTS -->
   <section class="section" id="projects">
-    <p class="eyebrow">PROYEK & KARYA PILIHAN</p><h2 class="section-title">Galeri foto <span>proyek saya.</span></h2>
-    <p class="section-desc">Beberapa eksplorasi proyek web, aplikasi, dan desain antarmuka.</p>
+    <p class="eyebrow">PROYEK & KARYA PILIHAN</p>
+
+    <h2 class="section-title">
+      Galeri foto <span>proyek saya.</span>
+    </h2>
+
+    <p class="section-desc">
+      Beberapa eksplorasi proyek web, aplikasi, dan desain antarmuka.
+    </p>
+
     <div class="project-grid">
-      <article class="project-card"><img src="assets/project_smk_portal_1796189977636.jpg" alt="Proyek portal SMK"><div><small>WEB DEVELOPMENT</small><h3>SMK Portal</h3><p>Eksplorasi tampilan portal informasi sekolah.</p></div></article>
-      <article class="project-card"><img src="assets/project_japanese_study_1796189979445.jpg" alt="Proyek belajar bahasa Jepang"><div><small>LEARNING PROJECT</small><h3>Japanese Study</h3><p>Eksplorasi media belajar bahasa Jepang.</p></div></article>
-      <article class="project-card"><img src="assets/project_kangkung_eco_1796189977410.jpg" alt="Proyek Kangkung Eco"><div><small>CREATIVE PROJECT</small><h3>Kangkung Eco</h3><p>Konsep proyek kreatif bertema lingkungan.</p></div></article>
+
+      <article class="project-card">
+        <img src="assets/project_smk_portal_1796189977636.jpg" alt="Proyek portal SMK">
+        <div>
+          <small>WEB DEVELOPMENT</small>
+          <h3>SMK Portal</h3>
+          <p>Eksplorasi tampilan portal informasi sekolah.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="assets/project_japanese_study_1796189979445.jpg" alt="Proyek belajar bahasa Jepang">
+        <div>
+          <small>LEARNING PROJECT</small>
+          <h3>Japanese Study</h3>
+          <p>Eksplorasi media belajar bahasa Jepang.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="assets/project_kangkung_eco_1796189977410.jpg" alt="Proyek Kangkung Eco">
+        <div>
+          <small>CREATIVE PROJECT</small>
+          <h3>Kangkung Eco</h3>
+          <p>Konsep proyek kreatif bertema lingkungan.</p>
+        </div>
+      </article>
+
     </div>
   </section>
+
+  <!-- EDUCATION -->
   <section class="section alt" id="education">
-    <p class="eyebrow">PENDIDIKAN & KUALIFIKASI</p><h2 class="section-title">Latar belakang <span>akademik.</span></h2>
-    <div class="education-card"><p class="eyebrow">2025 — SEKARANG</p><h3>SMK Krian 1 Sidoarjo</h3><p>Kelas 10 · Rekayasa Perangkat Lunak (RPL)</p><p>Mempelajari dasar-dasar rekayasa perangkat lunak, pemrograman web statis dan dinamis, perancangan UI/UX, serta pengelolaan basis data.</p></div>
+    <p class="eyebrow">PENDIDIKAN & KUALIFIKASI</p>
+
+    <h2 class="section-title">
+      Latar belakang <span>akademik.</span>
+    </h2>
+
+    <div class="education-card">
+      <p class="eyebrow">2025 — SEKARANG</p>
+      <h3>SMK Krian 1 Sidoarjo</h3>
+      <p>Kelas 10 · Rekayasa Perangkat Lunak (RPL)</p>
+
+      <p>
+        Mempelajari dasar-dasar rekayasa perangkat lunak,
+        pemrograman web statis dan dinamis, perancangan UI/UX,
+        serta pengelolaan basis data.
+      </p>
+    </div>
   </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section" id="certificates">
+
+    <p class="eyebrow">SERTIFIKAT & PENCAPAIAN</p>
+
+    <h2 class="section-title">
+      Sertifikat <span>dan pengalaman saya.</span>
+    </h2>
+
+    <p class="section-desc">
+      Dokumentasi pencapaian akademik, pembelajaran bahasa,
+      dan pengalaman selama mengikuti program pendidikan.
+    </p>
+
+    <!-- CATEGORY 1 -->
+    <div class="certificate-category">
+
+      <h3 class="category-title">
+        01. Sertifikat Akademik
+      </h3>
+
+      <p class="category-desc">
+        Pencapaian dalam bidang teknologi dan pengembangan perangkat lunak.
+      </p>
+
+      <div class="certificate-grid">
+
+        <article class="certificate-card">
+
+          <a href="assets/certificate-sololearn.jpg"
+             target="_blank" rel="noopener">
+
+            <img
+              src="assets/certificate-sololearn.jpg"
+              alt="Sertifikat Web Development Sololearn">
+          </a>
+
+          <div class="certificate-info">
+
+            <small>SOLOLEARN</small>
+
+            <h3>Web Development</h3>
+
+            <p>
+              Successfully completed the Web Development course
+              with theoretical and practical understanding.
+            </p>
+
+            <span class="certificate-date">
+              03 Desember 2026
+            </span>
+
+            <span class="certificate-id">
+              Certificate ID: CC-85HC2FVB
+            </span>
+
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- CATEGORY 2 -->
+    <div class="certificate-category">
+
+      <h3 class="category-title">
+        02. Sertifikat Bahasa & Pengalaman
+      </h3>
+
+      <p class="category-desc">
+        Pencapaian dalam pembelajaran bahasa Inggris dan
+        pengalaman mengikuti program pendidikan.
+      </p>
+
+      <div class="certificate-grid">
+
+        <!-- ENGLISH VERSITY -->
+        <article class="certificate-card">
+
+          <a href="assets/certificate-english-versity.jpg"
+             target="_blank" rel="noopener">
+
+            <img
+              src="assets/certificate-english-versity.jpg"
+              alt="Certificate of Achievement English Versity">
+          </a>
+
+          <div class="certificate-info">
+
+            <small>ENGLISH VERSITY</small>
+
+            <h3>English Program</h3>
+
+            <p>
+              Successfully completed English Program
+              at English Versity Kampung Inggris Pare Kediri.
+            </p>
+
+            <span class="certificate-date">
+              Registration: 0610/EV/S.K/XII/2024
+            </span>
+
+            <span class="certificate-id">
+              Achievement: Very Good
+            </span>
+
+          </div>
+        </article>
+
+        <!-- INGGRIS GO -->
+        <article class="certificate-card">
+
+          <a href="assets/certificate-inggris-go.jpg"
+             target="_blank" rel="noopener">
+
+            <img
+              src="assets/certificate-inggris-go.jpg"
+              alt="Certificate of Completion INGGRIS GO">
+          </a>
+
+          <div class="certificate-info">
+
+            <small>INGGRIS GO!</small>
+
+            <h3>1 Day Visit Kampung Inggris</h3>
+
+            <p>
+              Successfully completed the 1 Day Visit Kampung
+              Inggris SMP Proklamasi Balongbendo program.
+            </p>
+
+            <span class="certificate-date">
+              29 Desember 2025
+            </span>
+
+            <span class="certificate-id">
+              Performance Rating: Excellent
+            </span>
+
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
   <section class="section" id="contact">
-    <p class="eyebrow">KONTAK</p><h2 class="section-title">Mari berdiskusi tentang proyek atau <span>kolaborasi.</span></h2>
-    <p class="section-desc">Tertarik bekerja sama, berdiskusi seputar pengembangan web dan UI/UX, atau sekadar menyapa?</p>
-    <a class="btn primary" href="mailto:restu@example.com">Kirim Email</a>
+
+    <p class="eyebrow">KONTAK</p>
+
+    <h2 class="section-title">
+      Mari berdiskusi tentang proyek atau
+      <span>kolaborasi.</span>
+    </h2>
+
+    <p class="section-desc">
+      Tertarik bekerja sama, berdiskusi seputar pengembangan web
+      dan UI/UX, atau sekadar menyapa?
+    </p>
+
+    <a class="btn primary" href="mailto:restu@example.com">
+      Kirim Email
+    </a>
+
   </section>
+
 </main>
-<footer><a class="brand" href="#home">RESTU<span>.</span></a><p>© <span id="year"></span> Restu Putra. Dibuat dengan semangat belajar.</p></footer>
+
+<footer>
+  <a class="brand" href="#home">RESTU<span>.</span></a>
+  <p>© <span id="year"></span> Restu Putra. Dibuat dengan semangat belajar.</p>
+</footer>
+
 </body>
 </html>
