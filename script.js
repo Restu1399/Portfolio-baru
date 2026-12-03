@@ -74,9 +74,16 @@ const translations = {
     formCompany: "Perusahaan / Instansi",
     formPosition: "Posisi / Keperluan",
     formChoose: "Pilih keperluan",
+    optionInterview: "Wawancara kerja",
+    optionInternship: "Magang",
+    optionFreelance: "Proyek freelance",
+    optionCollaboration: "Kolaborasi",
+    optionOther: "Lainnya",
     formMessage: "Pesan / Detail undangan",
     formSubmit: "Kirim Formulir →",
-    formNote: "Informasi yang Anda kirim akan digunakan untuk keperluan komunikasi dan rekrutmen."
+    formNote: "Informasi yang Anda kirim akan digunakan untuk keperluan komunikasi dan rekrutmen.",
+
+    closeDetail: "Tutup detail −"
   },
 
   en: {
@@ -153,18 +160,28 @@ const translations = {
     formCompany: "Company / Organization",
     formPosition: "Position / Purpose",
     formChoose: "Select a purpose",
+    optionInterview: "Job interview",
+    optionInternship: "Internship",
+    optionFreelance: "Freelance project",
+    optionCollaboration: "Collaboration",
+    optionOther: "Other",
     formMessage: "Message / Invitation details",
     formSubmit: "Submit Form →",
-    formNote: "The information you provide will be used for communication and recruitment purposes."
+    formNote: "The information you provide will be used for communication and recruitment purposes.",
+
+    closeDetail: "Close details −"
   }
 };
 
+
 // MOBILE MENU
+
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 
 menuToggle.addEventListener("click", () => {
   navMenu.classList.toggle("open");
+
   menuToggle.textContent =
     navMenu.classList.contains("open") ? "✕" : "☰";
 });
@@ -176,9 +193,12 @@ navMenu.querySelectorAll("a").forEach(link => {
   });
 });
 
+
 // LANGUAGE
+
 function setLanguage(language) {
   const selected = translations[language];
+
   if (!selected) return;
 
   document.documentElement.lang = language;
@@ -198,6 +218,7 @@ function setLanguage(language) {
     );
   });
 
+  // Simpan bahasa yang dipilih
   localStorage.setItem("restu-language", language);
 }
 
@@ -209,7 +230,9 @@ document.querySelectorAll(".lang-btn").forEach(button => {
 
 setLanguage(localStorage.getItem("restu-language") || "id");
 
+
 // THEME
+
 const themeToggle = document.getElementById("themeToggle");
 
 if (localStorage.getItem("restu-theme") === "light") {
@@ -230,17 +253,102 @@ themeToggle.addEventListener("click", () => {
   );
 });
 
+
 // FOOTER YEAR
+
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
+
 // EXPERIENCE: KEEP ONLY ONE CARD OPEN
+
 document.querySelectorAll(".experience-card").forEach(card => {
   card.addEventListener("toggle", () => {
     if (card.open) {
       document.querySelectorAll(".experience-card").forEach(other => {
-        if (other !== card) other.open = false;
+        if (other !== card) {
+          other.open = false;
+        }
       });
     }
   });
+});
+
+
+// CERTIFICATE DETAIL MODAL
+
+const certificateModal = document.getElementById("certificateModal");
+const certificateClose = document.getElementById("certificateClose");
+const modalCertificateImage = document.getElementById("modalCertificateImage");
+const modalCertificateInfo = document.getElementById("modalCertificateInfo");
+
+let lastFocusedElement = null;
+
+
+// Buka detail sertifikat
+
+document.querySelectorAll(".certificate-card").forEach(card => {
+  const openButton = card.querySelector(".certificate-open");
+
+  if (!openButton) return;
+
+  openButton.addEventListener("click", () => {
+    const image = openButton.querySelector("img");
+    const info = card.querySelector(".certificate-info");
+
+    lastFocusedElement = openButton;
+
+    modalCertificateImage.src = image.src;
+    modalCertificateImage.alt = image.alt;
+
+    // Salin informasi sertifikat ke dalam popup
+    modalCertificateInfo.innerHTML = info.innerHTML;
+
+    certificateModal.classList.add("show");
+    certificateModal.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    certificateClose.focus();
+  });
+});
+
+
+// Tutup detail sertifikat
+
+function closeCertificateModal() {
+  certificateModal.classList.remove("show");
+  certificateModal.setAttribute("aria-hidden", "true");
+
+  document.body.style.overflow = "";
+
+  modalCertificateImage.src = "";
+  modalCertificateInfo.innerHTML = "";
+
+  if (lastFocusedElement) {
+    lastFocusedElement.focus();
+  }
+}
+
+certificateClose.addEventListener("click", closeCertificateModal);
+
+
+// Tutup jika area luar popup diklik
+
+certificateModal.addEventListener("click", event => {
+  if (event.target === certificateModal) {
+    closeCertificateModal();
+  }
+});
+
+
+// Tutup dengan tombol Escape
+
+document.addEventListener("keydown", event => {
+  if (
+    event.key === "Escape" &&
+    certificateModal.classList.contains("show")
+  ) {
+    closeCertificateModal();
+  }
 });
