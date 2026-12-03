@@ -39,392 +39,399 @@
       <button class="lang-btn active" data-lang="id">ID</button>
       <button class="lang-btn" data-lang="en">EN</button>
     </div>
-    <button class="theme-toggle" id="themeToggle">☼</button>
+    <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">☼</button>
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
-<section class="hero section" id="home">
-  <div class="hero-copy">
-    <p class="eyebrow" data-i18n="heroEyebrow">WEB DEVELOPMENT & UI/UX PORTFOLIO</p>
-    <p class="hello" data-i18n="heroHello">Halo, saya</p>
+  <!-- HERO -->
+  <section class="hero section" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow" data-i18n="heroEyebrow">WEB DEVELOPMENT & UI/UX PORTFOLIO</p>
+      <p class="hello" data-i18n="heroHello">Halo, saya</p>
 
-    <h1>Restu Airlangga <span>Putra.</span></h1>
+      <h1>Restu Airlangga <span>Putra.</span></h1>
 
-    <h2 data-i18n="heroRole">Frontend Developer · UI/UX Designer</h2>
+      <h2 data-i18n="heroRole">Frontend Developer · UI/UX Designer</h2>
 
-    <p class="lead" data-i18n="heroDesc">
-      Pelajar Rekayasa Perangkat Lunak yang memiliki minat dalam pengembangan web, desain antarmuka, dan teknologi digital.
-    </p>
+      <p class="lead" data-i18n="heroDesc">
+        Pelajar Rekayasa Perangkat Lunak yang memiliki minat dalam pengembangan web, desain antarmuka, dan teknologi digital.
+      </p>
 
-    <div class="actions">
-      <a href="#contact" class="btn primary" data-i18n="heroContact">Hubungi Saya</a>
-      <a href="#projects" class="btn secondary" data-i18n="heroProjects">Lihat Proyek</a>
-    </div>
-
-    <p class="social-note" data-i18n="heroNote">
-      Terbuka untuk belajar, berkembang, dan berkolaborasi.
-    </p>
-  </div>
-
-  <div class="hero-visual">
-    <div class="portrait-frame">
-      <img src="assets/profile.jpg" alt="Foto Restu Airlangga Putra" class="profile-image">
-    </div>
-  </div>
-</section>
-
-<div class="ticker">
-  <span>HTML · CSS · JAVASCRIPT · REACT · UI/UX DESIGN · WEB DEVELOPMENT · RESPONSIVE DESIGN · HTML · CSS · JAVASCRIPT ·</span>
-</div>
-
-<!-- ABOUT -->
-<section class="section" id="about">
-  <p class="eyebrow" data-i18n="aboutEyebrow">TENTANG SAYA</p>
-
-  <h2 class="section-title">
-    <span data-i18n="aboutTitle">Membangun pengalaman digital yang fungsional dan menarik.</span>
-  </h2>
-
-  <div class="two-col">
-    <p data-i18n="aboutText1">
-      Saya adalah pelajar jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo. Saya memiliki ketertarikan pada pengembangan website dan teknologi.
-    </p>
-
-    <p data-i18n="aboutText2">
-      Saya terus mengembangkan kemampuan dalam HTML, CSS, JavaScript, React, desain UI/UX, serta komunikasi dalam bahasa Indonesia dan Inggris.
-    </p>
-  </div>
-
-  <div class="chips">
-    <span>HTML5</span>
-    <span>CSS3</span>
-    <span>JavaScript</span>
-    <span>React</span>
-    <span>UI/UX Design</span>
-    <span>Git & GitHub</span>
-    <span>Responsive Design</span>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section class="section alt" id="skills">
-  <p class="eyebrow" data-i18n="skillsEyebrow">KEAHLIAN</p>
-  <h2 class="section-title" data-i18n="skillsTitle">Kemampuan dan teknologi.</h2>
-
-  <div class="skill-list">
-    <div class="skill">
-      <div><b>HTML5</b><span>89%</span></div>
-      <div class="track"><i style="width:89%"></i></div>
-    </div>
-
-    <div class="skill">
-      <div><b>CSS3</b><span>84%</span></div>
-      <div class="track"><i style="width:84%"></i></div>
-    </div>
-
-    <div class="skill">
-      <div><b>UI/UX Design</b><span>82%</span></div>
-      <div class="track"><i style="width:82%"></i></div>
-    </div>
-
-    <div class="skill">
-      <div><b>JavaScript</b><span>76%</span></div>
-      <div class="track"><i style="width:76%"></i></div>
-    </div>
-
-    <div class="skill">
-      <div><b>React</b><span>72%</span></div>
-      <div class="track"><i style="width:72%"></i></div>
-    </div>
-
-    <div class="skill">
-      <div><b>Git & GitHub</b><span>68%</span></div>
-      <div class="track"><i style="width:68%"></i></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section class="section" id="projects">
-  <p class="eyebrow" data-i18n="projectsEyebrow">PORTOFOLIO KARYA</p>
-  <h2 class="section-title" data-i18n="projectsTitle">Proyek pilihan saya.</h2>
-
-  <p class="section-desc" data-i18n="projectsDesc">
-    Beberapa proyek yang telah saya buat dan kembangkan.
-  </p>
-
-  <div class="project-grid">
-
-    <article class="project-card">
-      <img src="assets/project-portfolio.jpg" alt="Website Portfolio">
-      <div>
-        <small>WEB DEVELOPMENT · PERSONAL PROJECT</small>
-        <h3>Personal Portfolio Website</h3>
-        <p data-i18n="project1">
-          Pembuatan website portofolio pribadi untuk memperkenalkan profil, kemampuan, proyek, pendidikan, dan pengalaman saya.
-        </p>
-        <div class="chips">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
+      <div class="actions">
+        <a href="#contact" class="btn primary" data-i18n="heroContact">Hubungi Saya</a>
+        <a href="#projects" class="btn secondary" data-i18n="heroProjects">Lihat Proyek</a>
       </div>
-    </article>
 
-    <article class="project-card">
-      <img src="assets/project-kangkung.jpg" alt="Project Kangkung">
-      <div>
-        <small>CREATIVE PROJECT</small>
-        <h3>Project Kangkung</h3>
-        <p data-i18n="project2">
-          Proyek kreatif bertema kangkung yang menjadi salah satu hasil eksplorasi dan pengembangan ide saya.
-        </p>
-        <div class="chips">
-          <span>Creative</span><span>Project</span>
-        </div>
+      <p class="social-note" data-i18n="heroNote">
+        Terbuka untuk belajar, berkembang, dan berkolaborasi.
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait-frame">
+        <img src="assets/profile.jpg" alt="Foto Restu Airlangga Putra" class="profile-image">
       </div>
-    </article>
+    </div>
+  </section>
 
+  <div class="ticker">
+    <span>HTML · CSS · JAVASCRIPT · REACT · UI/UX DESIGN · WEB DEVELOPMENT · RESPONSIVE DESIGN · HTML · CSS · JAVASCRIPT ·</span>
   </div>
-</section>
 
-<!-- EXPERIENCE -->
-<section class="section alt" id="experience">
-  <p class="eyebrow" data-i18n="experienceEyebrow">PENGALAMAN & ORGANISASI</p>
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="eyebrow" data-i18n="aboutEyebrow">TENTANG SAYA</p>
 
-  <h2 class="section-title" data-i18n="experienceTitle">
-    Pengalaman dan aktivitas saya.
-  </h2>
+    <h2 class="section-title">
+      <span data-i18n="aboutTitle">Membangun pengalaman digital yang fungsional dan menarik.</span>
+    </h2>
 
-  <p class="section-desc" data-i18n="experienceDesc">
-    Pengalaman kegiatan ekstrakurikuler yang menjadi bagian dari pengembangan diri saya.
-  </p>
+    <div class="two-col">
+      <p data-i18n="aboutText1">
+        Saya adalah pelajar jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo. Saya memiliki ketertarikan pada pengembangan website dan teknologi.
+      </p>
 
-  <div class="experience-grid">
+      <p data-i18n="aboutText2">
+        Saya terus mengembangkan kemampuan dalam HTML, CSS, JavaScript, React, desain UI/UX, serta komunikasi dalam bahasa Indonesia dan Inggris.
+      </p>
+    </div>
 
-    <!-- ENGLISH -->
-    <details class="experience-card">
-      <summary>
-        <div class="experience-image">
-          <img src="assets/experience-english.jpg" alt="Ekstrakurikuler Bahasa Inggris">
-          <span class="expand-label" data-i18n="readMore">Lihat detail ↗</span>
-        </div>
+    <div class="chips">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>UI/UX Design</span>
+      <span>Git & GitHub</span>
+      <span>Responsive Design</span>
+    </div>
+  </section>
 
-        <div class="experience-info">
-          <small>LANGUAGE · EXTRACURRICULAR</small>
-          <h3 data-i18n="englishTitle">English Extracurricular</h3>
-          <p data-i18n="englishShort">
-            Pengalaman mengikuti kegiatan ekstrakurikuler Bahasa Inggris untuk mengembangkan kemampuan komunikasi.
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <p class="eyebrow" data-i18n="skillsEyebrow">KEAHLIAN</p>
+    <h2 class="section-title" data-i18n="skillsTitle">Kemampuan dan teknologi.</h2>
+
+    <div class="skill-list">
+      <div class="skill">
+        <div><b>HTML5</b><span>89%</span></div>
+        <div class="track"><i style="width:89%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>CSS3</b><span>84%</span></div>
+        <div class="track"><i style="width:84%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>UI/UX Design</b><span>82%</span></div>
+        <div class="track"><i style="width:82%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>JavaScript</b><span>76%</span></div>
+        <div class="track"><i style="width:76%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>React</b><span>72%</span></div>
+        <div class="track"><i style="width:72%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div><b>Git & GitHub</b><span>68%</span></div>
+        <div class="track"><i style="width:68%"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="eyebrow" data-i18n="projectsEyebrow">PORTOFOLIO KARYA</p>
+    <h2 class="section-title" data-i18n="projectsTitle">Proyek pilihan saya.</h2>
+
+    <p class="section-desc" data-i18n="projectsDesc">
+      Beberapa proyek yang telah saya buat dan kembangkan.
+    </p>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <img src="assets/project-portfolio.jpg" alt="Website Portfolio">
+        <div>
+          <small>WEB DEVELOPMENT · PERSONAL PROJECT</small>
+          <h3>Personal Portfolio Website</h3>
+          <p data-i18n="project1">
+            Pembuatan website portofolio pribadi untuk memperkenalkan profil, kemampuan, proyek, pendidikan, dan pengalaman saya.
           </p>
-          <span class="read-more" data-i18n="readFull">Baca selengkapnya +</span>
-        </div>
-      </summary>
-
-      <div class="experience-detail">
-        <h4 data-i18n="detailTitle">Tentang Pengalaman</h4>
-
-        <p data-i18n="englishDetail1">
-          Saya mengikuti kegiatan ekstrakurikuler Bahasa Inggris sebagai salah satu upaya untuk meningkatkan kemampuan berbahasa Inggris, terutama dalam komunikasi sehari-hari.
-        </p>
-
-        <p data-i18n="englishDetail2">
-          Melalui kegiatan ini, saya berkesempatan mengembangkan kepercayaan diri, memperluas kosakata, melatih pengucapan, serta meningkatkan kemampuan bekerja sama dan berkomunikasi.
-        </p>
-
-        <p class="detail-note" data-i18n="englishDetail3">
-          Pengalaman ini membantu saya untuk terus berkembang dalam kemampuan bahasa dan komunikasi.
-        </p>
-      </div>
-    </details>
-
-    <!-- JAPANESE -->
-    <details class="experience-card">
-      <summary>
-        <div class="experience-image">
-          <img src="assets/experience-japanese.jpg" alt="Ekstrakurikuler Bahasa Jepang">
-          <span class="expand-label" data-i18n="readMore">Lihat detail ↗</span>
-        </div>
-
-        <div class="experience-info">
-          <small>LANGUAGE · EXTRACURRICULAR</small>
-          <h3 data-i18n="japaneseTitle">Japanese Extracurricular</h3>
-          <p data-i18n="japaneseShort">
-            Pengalaman mempelajari bahasa Jepang dan mengenal budaya Jepang melalui kegiatan ekstrakurikuler.
-          </p>
-          <span class="read-more" data-i18n="readFull">Baca selengkapnya +</span>
-        </div>
-      </summary>
-
-      <div class="experience-detail">
-        <h4 data-i18n="detailTitle">Tentang Pengalaman</h4>
-
-        <p data-i18n="japaneseDetail1">
-          Saya mengikuti ekstrakurikuler Bahasa Jepang untuk mempelajari bahasa, kosakata, serta dasar-dasar komunikasi dalam bahasa Jepang.
-        </p>
-
-        <p data-i18n="japaneseDetail2">
-          Dalam kegiatan ini, saya juga memiliki kesempatan untuk mengenal huruf Jepang seperti Hiragana dan Katakana, serta mempelajari beberapa aspek budaya Jepang.
-        </p>
-
-        <p class="detail-note" data-i18n="japaneseDetail3">
-          Pengalaman ini menambah wawasan saya dan melatih kemampuan belajar bahasa asing.
-        </p>
-      </div>
-    </details>
-
-  </div>
-</section>
-
-<!-- EDUCATION -->
-<section class="section" id="education">
-  <p class="eyebrow" data-i18n="educationEyebrow">PENDIDIKAN</p>
-  <h2 class="section-title" data-i18n="educationTitle">Latar belakang akademik.</h2>
-
-  <div class="education-card">
-    <p class="eyebrow">2025 — PRESENT</p>
-    <h3>SMK Krian 1 Sidoarjo</h3>
-    <p data-i18n="educationMajor">Kelas 10 · Rekayasa Perangkat Lunak (RPL)</p>
-    <p data-i18n="educationDesc">
-      Mempelajari pemrograman web, pengembangan perangkat lunak, desain antarmuka, dan pengelolaan basis data.
-    </p>
-  </div>
-</section>
-
-<!-- CERTIFICATES -->
-<section class="section alt" id="certificates">
-  <p class="eyebrow" data-i18n="certEyebrow">SERTIFIKAT & PENCAPAIAN</p>
-  <h2 class="section-title" data-i18n="certTitle">Sertifikat dan pengalaman saya.</h2>
-
-  <p class="section-desc" data-i18n="certDesc">
-    Dokumentasi pencapaian akademik, pembelajaran bahasa, dan pengalaman pendidikan.
-  </p>
-
-  <div class="certificate-category">
-    <h3 class="category-title" data-i18n="certAcademic">01. Sertifikat Akademik</h3>
-
-    <div class="certificate-grid">
-      <article class="certificate-card">
-        <a href="assets/certificate-sololearn.jpg" target="_blank">
-          <img src="assets/certificate-sololearn.jpg" alt="Sololearn Certificate">
-        </a>
-        <div class="certificate-info">
-          <small>SOLOLEARN</small>
-          <h3>Web Development</h3>
-          <p data-i18n="soloDesc">Berhasil menyelesaikan kursus Web Development.</p>
-          <span class="certificate-date">03 Desember 2026</span>
-          <span class="certificate-id">Certificate ID: CC-85HC2FVB</span>
-        </div>
-      </article>
-    </div>
-  </div>
-
-  <div class="certificate-category">
-    <h3 class="category-title" data-i18n="certLanguage">02. Sertifikat Bahasa & Pengalaman</h3>
-
-    <div class="certificate-grid">
-
-      <article class="certificate-card">
-        <a href="assets/certificate-english-versity.jpg" target="_blank">
-          <img src="assets/certificate-english-versity.jpg" alt="English Versity">
-        </a>
-        <div class="certificate-info">
-          <small>ENGLISH VERSITY</small>
-          <h3>English Program</h3>
-          <p data-i18n="versityDesc">
-            Berhasil menyelesaikan program Bahasa Inggris di English Versity, Kampung Inggris Pare Kediri.
-          </p>
-          <span class="certificate-date">Registration: 0610/EV/S.K/XII/2024</span>
-          <span class="certificate-id">Achievement: Very Good</span>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
         </div>
       </article>
 
-      <article class="certificate-card">
-        <a href="assets/certificate-inggris-go.jpg" target="_blank">
-          <img src="assets/certificate-inggris-go.jpg" alt="INGGRIS GO">
-        </a>
-        <div class="certificate-info">
-          <small>INGGRIS GO!</small>
-          <h3>1 Day Visit Kampung Inggris</h3>
-          <p data-i18n="goDesc">
-            Berhasil mengikuti program 1 Day Visit Kampung Inggris.
+      <article class="project-card">
+        <img src="assets/project-kangkung.jpg" alt="Project Kangkung">
+        <div>
+          <small>CREATIVE PROJECT</small>
+          <h3>Project Kangkung</h3>
+          <p data-i18n="project2">
+            Proyek kreatif bertema kangkung yang menjadi salah satu hasil eksplorasi dan pengembangan ide saya.
           </p>
-          <span class="certificate-date">29 Desember 2025</span>
-          <span class="certificate-id">Performance Rating: Excellent</span>
+          <div class="chips">
+            <span>Creative</span><span>Project</span>
+          </div>
         </div>
       </article>
 
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACT -->
-<section class="section" id="contact">
-  <p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p>
-  <h2 class="section-title" data-i18n="contactTitle">Mari bekerja sama.</h2>
+  <!-- EXPERIENCE -->
+  <section class="section alt" id="experience">
+    <p class="eyebrow" data-i18n="experienceEyebrow">PENGALAMAN & ORGANISASI</p>
 
-  <p class="section-desc" data-i18n="contactDesc">
-    Isi formulir berikut untuk keperluan kerja sama, rekrutmen, atau undangan interview.
-  </p>
+    <h2 class="section-title" data-i18n="experienceTitle">
+      Pengalaman dan aktivitas saya.
+    </h2>
 
-  <form class="contact-form"
-    action="https://formsubmit.co/restuairlanggaputra@gmail.com"
-    method="POST">
+    <p class="section-desc" data-i18n="experienceDesc">
+      Pengalaman kegiatan ekstrakurikuler yang menjadi bagian dari pengembangan diri saya.
+    </p>
 
-    <input type="hidden" name="_subject" value="Portfolio Contact - Restu Airlangga Putra">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="true">
+    <div class="experience-grid">
 
-    <div class="form-grid">
+      <!-- ENGLISH -->
+      <details class="experience-card">
+        <summary>
+          <div class="experience-image">
+            <img src="assets/experience-english.jpg" alt="Ekstrakurikuler Bahasa Inggris">
+            <span class="expand-label" data-i18n="readMore">Lihat detail ↗</span>
+          </div>
 
-      <div class="form-group">
-        <label for="fullName" data-i18n="formName">Nama lengkap</label>
-        <input id="fullName" type="text" name="Nama Lengkap" placeholder="Nama lengkap Anda" required>
-      </div>
+          <div class="experience-info">
+            <small>LANGUAGE · EXTRACURRICULAR</small>
+            <h3 data-i18n="englishTitle">Ekstrakurikuler Bahasa Inggris</h3>
+            <p data-i18n="englishShort">
+              Pengalaman mengikuti kegiatan ekstrakurikuler Bahasa Inggris untuk mengembangkan kemampuan komunikasi.
+            </p>
+            <span class="read-more" data-i18n="readFull">Baca selengkapnya +</span>
+          </div>
+        </summary>
 
-      <div class="form-group">
-        <label for="email" data-i18n="formEmail">Alamat email</label>
-        <input id="email" type="email" name="Email" placeholder="nama@email.com" required>
-      </div>
+        <div class="experience-detail">
+          <h4 data-i18n="detailTitle">Tentang Pengalaman</h4>
 
-      <div class="form-group">
-        <label for="phone" data-i18n="formPhone">Nomor telepon / WhatsApp</label>
-        <input id="phone" type="tel" name="Nomor Telepon" placeholder="+62..." required>
-      </div>
+          <p data-i18n="englishDetail1">
+            Saya mengikuti kegiatan ekstrakurikuler Bahasa Inggris sebagai salah satu upaya untuk meningkatkan kemampuan berbahasa Inggris, terutama dalam komunikasi sehari-hari.
+          </p>
 
-      <div class="form-group">
-        <label for="company" data-i18n="formCompany">Perusahaan / Instansi</label>
-        <input id="company" type="text" name="Perusahaan" placeholder="Nama perusahaan">
-      </div>
+          <p data-i18n="englishDetail2">
+            Melalui kegiatan ini, saya berkesempatan mengembangkan kepercayaan diri, memperluas kosakata, melatih pengucapan, serta meningkatkan kemampuan bekerja sama dan berkomunikasi.
+          </p>
 
-      <div class="form-group full">
-        <label for="position" data-i18n="formPosition">Posisi / Keperluan</label>
-        <select id="position" name="Keperluan" required>
-          <option value="" data-i18n="formChoose">Pilih keperluan</option>
-          <option value="Job Interview">Job Interview</option>
-          <option value="Internship">Internship</option>
-          <option value="Freelance">Freelance Project</option>
-          <option value="Collaboration">Collaboration</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
+          <p class="detail-note" data-i18n="englishDetail3">
+            Pengalaman ini membantu saya untuk terus berkembang dalam kemampuan bahasa dan komunikasi.
+          </p>
+        </div>
+      </details>
 
-      <div class="form-group full">
-        <label for="message" data-i18n="formMessage">Pesan / Detail undangan</label>
-        <textarea id="message" name="Pesan" rows="6" placeholder="Tuliskan pesan Anda..." required></textarea>
-      </div>
+      <!-- JAPANESE -->
+      <details class="experience-card">
+        <summary>
+          <div class="experience-image">
+            <img src="assets/experience-japanese.jpg" alt="Ekstrakurikuler Bahasa Jepang">
+            <span class="expand-label" data-i18n="readMore">Lihat detail ↗</span>
+          </div>
+
+          <div class="experience-info">
+            <small>LANGUAGE · EXTRACURRICULAR</small>
+            <h3 data-i18n="japaneseTitle">Ekstrakurikuler Bahasa Jepang</h3>
+            <p data-i18n="japaneseShort">
+              Pengalaman mempelajari bahasa Jepang dan mengenal budaya Jepang melalui kegiatan ekstrakurikuler.
+            </p>
+            <span class="read-more" data-i18n="readFull">Baca selengkapnya +</span>
+          </div>
+        </summary>
+
+        <div class="experience-detail">
+          <h4 data-i18n="detailTitle">Tentang Pengalaman</h4>
+
+          <p data-i18n="japaneseDetail1">
+            Saya mengikuti ekstrakurikuler Bahasa Jepang untuk mempelajari bahasa, kosakata, serta dasar-dasar komunikasi dalam bahasa Jepang.
+          </p>
+
+          <p data-i18n="japaneseDetail2">
+            Dalam kegiatan ini, saya juga memiliki kesempatan untuk mengenal huruf Jepang seperti Hiragana dan Katakana, serta mempelajari beberapa aspek budaya Jepang.
+          </p>
+
+          <p class="detail-note" data-i18n="japaneseDetail3">
+            Pengalaman ini menambah wawasan saya dan melatih kemampuan belajar bahasa asing.
+          </p>
+        </div>
+      </details>
 
     </div>
+  </section>
 
-    <button type="submit" class="btn primary submit-btn" data-i18n="formSubmit">
-      Kirim Formulir →
-    </button>
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <p class="eyebrow" data-i18n="educationEyebrow">PENDIDIKAN</p>
+    <h2 class="section-title" data-i18n="educationTitle">Latar belakang akademik.</h2>
 
-    <p class="form-note" data-i18n="formNote">
-      Informasi yang Anda kirim akan digunakan untuk keperluan komunikasi dan rekrutmen.
+    <div class="education-card">
+      <p class="eyebrow">2025 — PRESENT</p>
+      <h3>SMK Krian 1 Sidoarjo</h3>
+      <p data-i18n="educationMajor">Kelas 10 · Rekayasa Perangkat Lunak (RPL)</p>
+      <p data-i18n="educationDesc">
+        Mempelajari pemrograman web, pengembangan perangkat lunak, desain antarmuka, dan pengelolaan basis data.
+      </p>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section alt" id="certificates">
+    <p class="eyebrow" data-i18n="certEyebrow">SERTIFIKAT & PENCAPAIAN</p>
+    <h2 class="section-title" data-i18n="certTitle">Sertifikat dan pengalaman saya.</h2>
+
+    <p class="section-desc" data-i18n="certDesc">
+      Dokumentasi pencapaian akademik, pembelajaran bahasa, dan pengalaman pendidikan.
     </p>
-  </form>
-</section>
+
+    <div class="certificate-category">
+      <h3 class="category-title" data-i18n="certAcademic">01. Sertifikat Akademik</h3>
+
+      <div class="certificate-grid">
+        <article class="certificate-card">
+          <button type="button" class="certificate-open"
+            aria-label="Lihat detail sertifikat SoloLearn">
+            <img src="assets/certificate-sololearn.jpg" alt="Sololearn Certificate">
+          </button>
+
+          <div class="certificate-info">
+            <small>SOLOLEARN</small>
+            <h3>Web Development</h3>
+            <p data-i18n="soloDesc">Berhasil menyelesaikan kursus Web Development.</p>
+            <span class="certificate-date">03 Desember 2026</span>
+            <span class="certificate-id">Certificate ID: CC-85HC2FVB</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="certificate-category">
+      <h3 class="category-title" data-i18n="certLanguage">02. Sertifikat Bahasa & Pengalaman</h3>
+
+      <div class="certificate-grid">
+
+        <article class="certificate-card">
+          <button type="button" class="certificate-open"
+            aria-label="Lihat detail sertifikat English Versity">
+            <img src="assets/certificate-english-versity.jpg" alt="English Versity Certificate">
+          </button>
+
+          <div class="certificate-info">
+            <small>ENGLISH VERSITY</small>
+            <h3>English Program</h3>
+            <p data-i18n="versityDesc">
+              Berhasil menyelesaikan program Bahasa Inggris di English Versity, Kampung Inggris Pare Kediri.
+            </p>
+            <span class="certificate-date">Registration: 0610/EV/S.K/XII/2024</span>
+            <span class="certificate-id">Achievement: Very Good</span>
+          </div>
+        </article>
+
+        <article class="certificate-card">
+          <button type="button" class="certificate-open"
+            aria-label="Lihat detail sertifikat INGGRIS GO">
+            <img src="assets/certificate-inggris-go.jpg" alt="INGGRIS GO Certificate">
+          </button>
+
+          <div class="certificate-info">
+            <small>INGGRIS GO!</small>
+            <h3>1 Day Visit Kampung Inggris</h3>
+            <p data-i18n="goDesc">
+              Berhasil mengikuti program 1 Day Visit Kampung Inggris.
+            </p>
+            <span class="certificate-date">29 Desember 2025</span>
+            <span class="certificate-id">Performance Rating: Excellent</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p>
+    <h2 class="section-title" data-i18n="contactTitle">Mari bekerja sama.</h2>
+
+    <p class="section-desc" data-i18n="contactDesc">
+      Isi formulir berikut untuk keperluan kerja sama, rekrutmen, atau undangan interview.
+    </p>
+
+    <form class="contact-form"
+      action="https://formsubmit.co/restuairlanggaputra@gmail.com"
+      method="POST">
+
+      <input type="hidden" name="_subject" value="Portfolio Contact - Restu Airlangga Putra">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="fullName" data-i18n="formName">Nama lengkap</label>
+          <input id="fullName" type="text" name="Nama Lengkap" placeholder="Nama lengkap Anda" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email" data-i18n="formEmail">Alamat email</label>
+          <input id="email" type="email" name="Email" placeholder="nama@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone" data-i18n="formPhone">Nomor telepon / WhatsApp</label>
+          <input id="phone" type="tel" name="Nomor Telepon" placeholder="+62..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="company" data-i18n="formCompany">Perusahaan / Instansi</label>
+          <input id="company" type="text" name="Perusahaan" placeholder="Nama perusahaan">
+        </div>
+
+        <div class="form-group full">
+          <label for="position" data-i18n="formPosition">Posisi / Keperluan</label>
+          <select id="position" name="Keperluan" required>
+            <option value="" data-i18n="formChoose">Pilih keperluan</option>
+            <option value="Job Interview" data-i18n="optionInterview">Wawancara kerja</option>
+            <option value="Internship" data-i18n="optionInternship">Magang</option>
+            <option value="Freelance" data-i18n="optionFreelance">Proyek freelance</option>
+            <option value="Collaboration" data-i18n="optionCollaboration">Kolaborasi</option>
+            <option value="Other" data-i18n="optionOther">Lainnya</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label for="message" data-i18n="formMessage">Pesan / Detail undangan</label>
+          <textarea id="message" name="Pesan" rows="6"
+            placeholder="Tuliskan pesan Anda..." required></textarea>
+        </div>
+
+      </div>
+
+      <button type="submit" class="btn primary submit-btn" data-i18n="formSubmit">
+        Kirim Formulir →
+      </button>
+
+      <p class="form-note" data-i18n="formNote">
+        Informasi yang Anda kirim akan digunakan untuk keperluan komunikasi dan rekrutmen.
+      </p>
+    </form>
+  </section>
 
 </main>
 
@@ -432,6 +439,24 @@
   <a href="#home" class="brand">RESTU AIRLANGGA PUTRA<span>.</span></a>
   <p>© <span id="year"></span> Restu Airlangga Putra.</p>
 </footer>
+
+<!-- CERTIFICATE DETAIL MODAL -->
+<div class="certificate-modal" id="certificateModal" aria-hidden="true">
+  <div class="certificate-modal-content"
+    role="dialog" aria-modal="true"
+    aria-label="Detail sertifikat">
+
+    <button type="button" class="certificate-close"
+      id="certificateClose" aria-label="Tutup">&times;</button>
+
+    <img id="modalCertificateImage"
+      class="modal-certificate-image"
+      src=""
+      alt="Certificate">
+
+    <div id="modalCertificateInfo" class="certificate-info"></div>
+  </div>
+</div>
 
 </body>
 </html>
